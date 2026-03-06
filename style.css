@@ -1,0 +1,32 @@
+/* Ordlistans lista */
+dl{
+    margin-top:20px;
+    }
+    
+    /* Ordet */
+    dt{
+    font-weight:bold;
+    font-size:18px;
+    color:#2c3e50;
+    margin-top:15px;
+    }
+    
+    /* Förklaringen */
+    dd{
+    margin-left:20px;
+    color:#555;
+    margin-bottom:10px;
+    }
+    
+    /* Sidebar design */
+    #sidebar{
+    background:#f5f5f5;
+    padding:20px;
+    border-radius:10px;
+    }
+    @media (max-width: 780px) {
+        .layout { grid-template-columns: 1fr; padding: 24px 20px 60px; }
+        header  { padding: 36px 20px 32px; }
+        .sidebar { position: static; }
+        .stats  { gap: 22px; }
+      }
